@@ -5,6 +5,12 @@ Một hệ thống dựa trên web để quản lý việc cho thuê sách.
 
 Giúp chủ cửa hàng quản lý sách, khách hàng, đơn đặt thuê và thanh toán một cách hiệu quả.
 
+## Thiết lập dữ liệu
+- Database name: cnmoi
+- Server: localhost
+- username = huy
+- password = 123456
+
 ## Tính năng
 - Quản lý danh mục sách
 - Quản lý khách hàng
@@ -21,3 +27,4 @@ Giúp chủ cửa hàng quản lý sách, khách hàng, đơn đặt thuê và t
 
 ## Tác giả
 Nguyên Thanh Quốc Huy
+
