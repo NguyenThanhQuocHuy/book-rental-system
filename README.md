@@ -6,9 +6,9 @@ Một hệ thống dựa trên web để quản lý việc cho thuê sách.
 Giúp chủ cửa hàng quản lý sách, khách hàng, đơn đặt thuê và thanh toán một cách hiệu quả.
 
 ## Thiết lập dữ liệu
-- Database name: cnmoi
+- Database name: ptud
 - Server: localhost
-- username = huy
+- username = nhomptud
 - password = 123456
 
 ## Tính năng
@@ -27,4 +27,5 @@ Giúp chủ cửa hàng quản lý sách, khách hàng, đơn đặt thuê và t
 
 ## Tác giả
 Nguyên Thanh Quốc Huy
+
 
